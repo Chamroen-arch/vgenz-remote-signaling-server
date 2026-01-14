@@ -1,0 +1,15 @@
+IMPORTANT:
+- Follow prompts/RULES.md
+- Only allowed dependency: ws
+- Do not create files outside locked tree
+
+Create a Node.js project with:
+- package.json (type=module)
+- dependency: ws
+- src/index.js starts an HTTP server with:
+  - GET /health -> OK
+  - upgrades GET /ws to WebSocket (ws library)
+
+Ensure:
+- npm install
+- npm start

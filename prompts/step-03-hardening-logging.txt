@@ -1,0 +1,10 @@
+Hardening + logging.
+
+Requirements:
+- config.js supports:
+  - PORT (default 5179)
+  - LOG_SDP (default false)
+  - RATE_LIMIT_MAX (default 200)
+  - RATE_LIMIT_WINDOW_MS (default 10000)
+- Implement best-effort per-conn rate limiting (drop + log)
+- Do NOT log raw SDP unless LOG_SDP=true

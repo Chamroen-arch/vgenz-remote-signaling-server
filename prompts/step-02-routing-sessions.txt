@@ -1,0 +1,14 @@
+Implement routing + in-memory session store per SPEC.md.
+
+Requirements:
+- sessionStore.js:
+  - map clientId -> agentConn
+  - map sessionId -> session {agentConnId, controllerConnId, agentType, pin, state}
+- router.js:
+  - handle types: register, connect_request, allow, deny, sdp_offer, sdp_answer, ice, end, heartbeat
+  - enforce one active session per agent
+  - pin mismatch check using last registered pin for clientId
+  - relay sdp/ice/end by sessionId to opposite side
+- messages.js:
+  - helper getType(obj) and basic validation per message type
+- On disconnect: cleanup mappings and send end to other side if needed

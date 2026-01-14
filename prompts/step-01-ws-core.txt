@@ -1,0 +1,8 @@
+Implement core WebSocket accept loop and connection bookkeeping.
+
+Requirements:
+- Each WebSocket connection gets connId (uuid v4 via crypto.randomUUID())
+- Parse incoming text frames as JSON safely; invalid JSON ignored with log
+- All outgoing are JSON text frames
+- Provide log.js logger with timestamps
+- wsServer.js handles upgrade path /ws and rejects other paths

@@ -1,0 +1,3 @@
+Docs-only finish.
+- Update README.md with sample JSON messages for register/connect/allow and sdp relay.
+- Update CHECKLIST.md with disconnect cleanup test steps.
